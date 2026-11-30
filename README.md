@@ -17,6 +17,13 @@ flowchart TD
 - The firmware uses a Blynk datastream and event notification.
 - A hardware button supplies the events.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32-S3-DevKitC-1 | Event controller | PlatformIO esp32-s3-devkitc-1 |
+| Push button | Event input | GPIO17 with internal pull-up |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -31,3 +38,12 @@ flowchart TD
 ## Configuration notes
 
 - The PlatformIO target is esp32-s3-devkitc-1. The project records button events and has no documented location-tracking input.
+
+## Release notes
+
+- The public bench copy preserves the button edge and cooldown. It logs events over serial. The original Blynk configuration and fixed message link stay out of the repository.
+
+## Source files
+
+- [source/platformio.ini](source/platformio.ini)
+- [source/src/main.cpp](source/src/main.cpp)
