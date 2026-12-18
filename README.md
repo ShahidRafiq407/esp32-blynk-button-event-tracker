@@ -2,7 +2,7 @@
 
 An ESP32 prototype that logs hardware button events to Blynk and sends a notification. A short cooldown limits duplicate events from repeated presses.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete ESP32 Blynk Button Event Tracker guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/esp32-blynk-button-event-tracker/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete ESP32 Blynk Button Event Tracker guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/esp32-panic-button/).
 
 **Stage** · Firmware prototype
 
